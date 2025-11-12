@@ -1,0 +1,23 @@
+.container {
+  display: flex;
+  align-items: flex-start;
+  border: 1px solid black;
+  background-color: rgba(0, 0, 255, 0.309);
+  width: 100%;
+}
+
+.title {
+  flex: 0 0 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+  padding: 20px;
+}
+
+.questionsContainer {
+  flex-grow: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}

@@ -1,0 +1,1 @@
+export { GameScoreCounter } from './GameScoreCounter';

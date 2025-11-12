@@ -1,0 +1,57 @@
+:root {
+  /* Основные цвета для тем */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-gray: #808080;
+
+  /* Переменные для управления цветом фона */
+  --background-primary-color: #c0c0c0;
+  --background-secondary-color: #3e3e3e;
+
+  /* Переменные для управления цветом текста */
+  --text-color-primary: var(--color-black);
+  --text-color-secondary: var(--color-gray);
+
+  /* Переменные для управления цветом бордеров */
+  --border-color: var(--color-black);
+
+  /* Шрифты */
+  --font-size-small: 12px;
+  --font-size-base: 16px;
+  --font-size-large: 24px;
+  --line-height-small: 1.4;
+  --line-height-base: 1.5;
+  --line-height-large: 1.8;
+  --font-family-primary: 'Lora', serif;
+
+  /* Радиусы границ */
+  --border-radius-small: 4px;
+  --border-radius-medium: 8px;
+  --border-radius-large: 12px;
+
+  /* Настройки анимации */
+  --transition-duration: 0.3s;
+  --transition-timing: ease-in-out;
+  --box-shadow-default: 0 2px 4px rgb(0 0 0 / 10%);
+
+  /* Значения z-index */
+  --z-index-base: 0;
+  --z-index-dropdown: 1500;
+  --z-index-popover: 1400;
+  --z-index-tooltip: 1100;
+  --z-index-modal: 1000;
+}
+
+/* Тема светлая */
+.light {
+  --background-color: var(--background-primary-color);
+  --text-color-primary: var(--color-black);
+  --border-color: var(--color-gray);
+}
+
+/* Тема темная */
+.dark {
+  --background-color: var(--background-secondary-color);
+  --text-color-primary: var(--color-white);
+  --border-color: var(--color-white);
+}
